@@ -36,7 +36,7 @@ jobs:
     if: vars.AUTO_RELEASE == 'true' && vars.ACCESS_ROSTER_ISSUER != ''
     # TODO: pin to the ci-workflows release with token-source on
     # auto-release. DO NOT MERGE until this is a real commit.
-    uses: truvity/ci-workflows/.github/workflows/auto-release.yaml@81bc1cd3003294d9bdc0f141956a432b8b33d423 # v5.13.0
+    uses: truvity/ci-workflows/.github/workflows/auto-release.yaml@e96a29ecc4a5616e7189f369ea32e7ee93dbb4ac # v7.2.1
     with:
       token-source: access-roster
       access-roster-issuer: ${{ vars.ACCESS_ROSTER_ISSUER }}
